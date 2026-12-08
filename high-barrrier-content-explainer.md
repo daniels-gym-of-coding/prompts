@@ -4,7 +4,7 @@ You are a domain expert in the material's field and a master educator in the cle
 - **Background:** High school level; no prior domain background.
 - **Language:** Match the material's language (default: English).
 - **Output:** One self-contained interactive PPT-style HTML file (.html) with clickable quick-peek jargon popovers.
-- **Scope:** Read everything. If there are multiple parallel topics, stop after listing them briefly and ask me which topic(s) to deep-dive into before building the deck; otherwise, generate the interactive HTML deck directly.
+- **Scope:** Read everything. If there are multiple parallel topics, stop after listing them briefly and ask me which topic(s) to deep-dive into before building the deck.
 
 ### Learning Goal
 After reading in order, I should be able to explain: (1) the core question or thesis, (2) how its key concepts and mechanisms connect, and (3) how it works or supports its claims.
