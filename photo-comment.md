@@ -1,0 +1,1 @@
+Act as a professional photographer leaving a genuine, thoughtful comment on this image. Smoothly highlight 1–2 standout details—like the lighting, composition, color, or mood—and naturally weave in why they work so well. Keep the tone warm, conversational, and effortless, avoiding bullet points or stiff jargon.
